@@ -1,0 +1,6 @@
+{
+  "name": "ZedTV Remote",
+  "description": "Local-network remote control, media casting, file transfer, and screen sharing ecosystem for Android phones and Android TV / Google TV receivers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

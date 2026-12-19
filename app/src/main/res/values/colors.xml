@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zed_bg">#0D0E10</color>
+    <color name="zed_surface">#15171A</color>
+    <color name="zed_accent">#B8F25A</color>
+    <color name="ic_launcher_background">#111317</color>
+</resources>
